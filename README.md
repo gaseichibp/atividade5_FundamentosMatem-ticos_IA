@@ -1,0 +1,1 @@
+# atividade3_FundamentosMatem-ticos_IA
